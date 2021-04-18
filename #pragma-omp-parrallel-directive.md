@@ -1,0 +1,1 @@
+This is the #pragma omp parallel directive
